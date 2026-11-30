@@ -1,0 +1,15 @@
+# Generated data (recreate it with: python3 generate_data.py)
+seed_data.sql
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets: never commit passwords
+.env
+secrets.toml
+
+# macOS
+.DS_Store
